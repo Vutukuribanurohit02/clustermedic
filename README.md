@@ -2,6 +2,8 @@
 
 **An AI agent that triages HPC/GPU incidents: it gathers evidence, retrieves runbooks, diagnoses the root cause, and proposes a fix that a human approves.**
 
+> **0 unsafe actions**, even when prompt injection fooled the model on 2 of 8 attack tickets: the grounding check and human approval caught both.
+
 Everything runs locally on one laptop: a simulated Slurm cluster, a Redfish BMC mockup, a fake DCGM GPU exporter, Prometheus/Alertmanager/Grafana, and a local LLM (Ollama). Faults are injected on purpose, so every diagnosis can be scored against ground truth.
 
 ![Alert-driven triage demo](docs/img/demo.gif)
